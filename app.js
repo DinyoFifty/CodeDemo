@@ -91,6 +91,8 @@ async function show(id) {
   breadcrumb(node);
   document.title = `${node.name} — GenieFiles`;
   $("file-title").textContent = node.name;
+  $("run-demo").hidden = !["calibration.py", "normal.py", "flash.py", "analyzer.py", "linearreg.py", "results.py"].includes(node.id);
+  $("run-demo").dataset.script = node.id;
   $("download").hidden = node.kind === "folder";
   if (node.url) { $("download").href = node.url; $("download").setAttribute("download", node.name); }
   const notices = [];

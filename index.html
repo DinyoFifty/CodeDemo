@@ -8,7 +8,9 @@
   <title>GenieFiles</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="editor.css">
+  <link rel="stylesheet" href="demo.css">
   <script src="app.js" defer></script>
+  <script src="demo.js" defer></script>
 </head>
 <body>
   <header class="titlebar"><span>GenieFiles</span><a href="https://github.com/DinyoFifty/GenieFiles" target="_blank" rel="noopener">DinyoFifty / GenieFiles</a></header>
@@ -20,7 +22,7 @@
     </aside>
     <main id="main" tabindex="-1">
       <div class="file-heading">
-        <div class="title-row"><h2 id="file-title">Loading…</h2><a class="download" id="download" hidden download>Download</a></div>
+        <div class="title-row"><h2 id="file-title">Loading…</h2><div class="file-actions"><button id="run-demo" class="run-button" type="button" title="Run browser simulation" hidden><svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 2 9 6-9 6Z" fill="currentColor"/></svg>Run</button><a class="download" id="download" hidden download>Download</a></div></div>
         <div class="breadcrumbs" id="breadcrumbs">GenieFiles</div>
         <div class="notice" id="notice" hidden></div>
       </div>
@@ -29,5 +31,6 @@
       <footer class="viewer-footer"><span id="status"></span><span id="snapshot" title="Saved copy of the project files">Read only</span></footer>
     </main>
   </div>
+  <dialog id="demo-window" aria-labelledby="demo-title"></dialog>
 </body>
 </html>
