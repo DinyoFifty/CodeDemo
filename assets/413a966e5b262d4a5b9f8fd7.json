@@ -1,0 +1,132 @@
+{
+  "source": "[temporary input]",
+  "session_started_at_utc": "2026-11-23T09:28:23.043526+00:00",
+  "records": 100,
+  "selected_field": "distanceMainRaw",
+  "stop_reason": "target_reached",
+  "finite_reported_distance_count": 100,
+  "finite_filtered_estimate_count": 100,
+  "estimate_target": 100,
+  "target_reached": true,
+  "additional_recorded_results": 0,
+  "reports_saved": true,
+  "user_stopped": false,
+  "board_pair": [
+    "SIMULATED-initiator",
+    "SIMULATED-reflector"
+  ],
+  "calibration": {
+    "batch_id": "SIMULATED-116ce7763d1f44fbb0a5b5e9303c0a1b",
+    "firmware": {
+      "mode": "isolated",
+      "projects": {
+        "initiator": {
+          "project": "bt_cs_ncp",
+          "physical_antenna": 1,
+          "available_antennas": 1,
+          "aox_control_pins": 0,
+          "offset_config_type": "wireless",
+          "wireless_offsets_cm": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wired_offsets_cm": [
+            25,
+            25,
+            0,
+            0
+          ]
+        },
+        "reflector": {
+          "project": "bt_cs_soc_reflector_studio",
+          "physical_antenna": 1,
+          "available_antennas": 1,
+          "aox_control_pins": 0,
+          "offset_config_type": "wireless",
+          "wireless_offsets_cm": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wired_offsets_cm": [
+            25,
+            25,
+            0,
+            0
+          ]
+        }
+      },
+      "fingerprint": "SIMULATED-7cebaf80035073dbab3e89041667d57de6980eca31737c2e40589ff6e87eb5d8"
+    },
+    "rotated_board": "reflector",
+    "fixed_yaw_deg": 0,
+    "setup": {
+      "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards."
+    },
+    "batch_name": "Batch2_ANT1-ANT1_SIMULATED_0cm",
+    "attempt_id": "9c362c1d1f384d5bb7570f167301c5b3",
+    "started_at_utc": "2026-11-23T09:28:23.032523+00:00"
+  },
+  "firmware": {
+    "mode": "isolated",
+    "projects": {
+      "initiator": {
+        "project": "bt_cs_ncp",
+        "physical_antenna": 1,
+        "available_antennas": 1,
+        "aox_control_pins": 0,
+        "offset_config_type": "wireless",
+        "wireless_offsets_cm": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wired_offsets_cm": [
+          25,
+          25,
+          0,
+          0
+        ]
+      },
+      "reflector": {
+        "project": "bt_cs_soc_reflector_studio",
+        "physical_antenna": 1,
+        "available_antennas": 1,
+        "aox_control_pins": 0,
+        "offset_config_type": "wireless",
+        "wireless_offsets_cm": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wired_offsets_cm": [
+          25,
+          25,
+          0,
+          0
+        ]
+      }
+    },
+    "fingerprint": "SIMULATED-7cebaf80035073dbab3e89041667d57de6980eca31737c2e40589ff6e87eb5d8"
+  },
+  "firmware_source": "saved_project_configuration",
+  "simulated": true,
+  "mean_reported_distance_m": 1.4399013481298706,
+  "actual_distance_m": 1,
+  "conditions": {
+    "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+    "initiator_yaw_deg": 0,
+    "reflector_yaw_deg": 90
+  },
+  "mean_signed_error_m": 0.4399013481298703,
+  "mae_m": 0.4399013481298703,
+  "rmse_m": 0.44382414337119486,
+  "source_bytes_read": 14358,
+  "pending_partial_line_bytes": 0,
+  "limitation": "Includes existing recording history. Read time is host observation time, not measurement time. Finite reported results do not prove valid status or complete attempts. No reliability, latency, or rate inferred."
+}

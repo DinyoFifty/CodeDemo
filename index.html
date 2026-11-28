@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore Genie BLE testing scripts, antenna offsets, and saved measurement results in your browser.">
+  <meta name="theme-color" content="#1e1e1e">
+  <title>GenieFiles</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="editor.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="titlebar"><span>GenieFiles</span><a href="https://github.com/DinyoFifty/GenieFiles" target="_blank" rel="noopener">DinyoFifty / GenieFiles</a></header>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Project files">
+      <div class="sidebar-heading"><h1>Explorer</h1><button class="icon-button" id="collapse" title="Collapse folders" aria-label="Collapse folders"></button></div>
+      <div class="search-wrap"><label class="sr-only" for="search">Find a file or folder</label><input id="search" type="search" placeholder="Search files" autocomplete="off"></div>
+      <nav id="tree" aria-label="File browser"><p class="loading">Loading files…</p></nav>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="file-heading">
+        <div class="title-row"><h2 id="file-title">Loading…</h2><a class="download" id="download" hidden download>Download</a></div>
+        <div class="breadcrumbs" id="breadcrumbs">GenieFiles</div>
+        <div class="notice" id="notice" hidden></div>
+      </div>
+      <div id="toolbar" class="toolbar"></div>
+      <section id="preview" class="preview" aria-label="File preview" aria-live="polite"></section>
+      <footer class="viewer-footer"><span id="status"></span><span id="snapshot" title="Saved copy of the project files">Read only</span></footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,134 @@
+{
+  "source": ".\\data\\record-genie-dacc7884e292416f8bc9769c8245a368.jsonl",
+  "session_started_at_utc": "2026-11-24T15:00:59.111780+00:00",
+  "records": 101,
+  "selected_field": "distanceMain",
+  "stop_reason": "analyzer_interrupted",
+  "finite_reported_distance_count": 100,
+  "finite_filtered_estimate_count": 100,
+  "observed_finite_filtered_result_count": 101,
+  "observed_without_finite_filtered_distance_count": 0,
+  "estimate_target": 100,
+  "target_reached": true,
+  "additional_recorded_results": 1,
+  "reports_saved": true,
+  "user_stopped": false,
+  "board_pair": [
+    "ble-pd-449FDA248673",
+    "ble-pd-449FDA247B6A"
+  ],
+  "calibration": {
+    "batch_id": "62f188204374413c87fc157de6e49bf4",
+    "firmware": {
+      "mode": "isolated",
+      "projects": {
+        "initiator": {
+          "project": "bt_cs_ncp",
+          "physical_antenna": 1,
+          "available_antennas": 1,
+          "aox_control_pins": 0,
+          "offset_config_type": "wireless",
+          "wireless_offsets_cm": [
+            20,
+            60,
+            0,
+            0
+          ],
+          "wired_offsets_cm": [
+            25,
+            25,
+            0,
+            0
+          ]
+        },
+        "reflector": {
+          "project": "bt_cs_soc_reflector_studio",
+          "physical_antenna": 1,
+          "available_antennas": 1,
+          "aox_control_pins": 0,
+          "offset_config_type": "wireless",
+          "wireless_offsets_cm": [
+            20,
+            60,
+            0,
+            0
+          ],
+          "wired_offsets_cm": [
+            25,
+            25,
+            0,
+            0
+          ]
+        }
+      },
+      "fingerprint": "34c7cf9be3f9e787f7a7f8f7e6140246da2e2e2b817be3294b399a1fe6fbd368"
+    },
+    "rotated_board": "reflector",
+    "fixed_yaw_deg": 0.0,
+    "setup": {
+      "reflector_height_m": 0.0
+    },
+    "batch_name": "Batch3_ANT1-ANT1",
+    "attempt_id": "71bd9a7191f94425b34f6a6450d33a51",
+    "started_at_utc": "2026-11-24T15:00:43.274216+00:00"
+  },
+  "firmware": {
+    "mode": "isolated",
+    "projects": {
+      "initiator": {
+        "project": "bt_cs_ncp",
+        "physical_antenna": 1,
+        "available_antennas": 1,
+        "aox_control_pins": 0,
+        "offset_config_type": "wireless",
+        "wireless_offsets_cm": [
+          20,
+          60,
+          0,
+          0
+        ],
+        "wired_offsets_cm": [
+          25,
+          25,
+          0,
+          0
+        ]
+      },
+      "reflector": {
+        "project": "bt_cs_soc_reflector_studio",
+        "physical_antenna": 1,
+        "available_antennas": 1,
+        "aox_control_pins": 0,
+        "offset_config_type": "wireless",
+        "wireless_offsets_cm": [
+          20,
+          60,
+          0,
+          0
+        ],
+        "wired_offsets_cm": [
+          25,
+          25,
+          0,
+          0
+        ]
+      }
+    },
+    "fingerprint": "34c7cf9be3f9e787f7a7f8f7e6140246da2e2e2b817be3294b399a1fe6fbd368"
+  },
+  "firmware_source": "saved_project_configuration",
+  "simulated": false,
+  "mean_reported_distance_m": 5.464948496818545,
+  "actual_distance_m": 1,
+  "conditions": {
+    "reflector_height_m": 0.0,
+    "initiator_yaw_deg": 0.0,
+    "reflector_yaw_deg": 0
+  },
+  "mean_signed_error_m": 4.4649484968185424,
+  "mae_m": 4.4649484968185424,
+  "rmse_m": 4.4656911109726405,
+  "source_bytes_read": 25232,
+  "pending_partial_line_bytes": 0,
+  "limitation": "Includes existing recording history. Read time is host observation time, not measurement time. Finite reported results do not prove valid status or complete attempts. No reliability, latency, or rate inferred."
+}

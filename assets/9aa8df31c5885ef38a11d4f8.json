@@ -1,0 +1,744 @@
+{
+  "version": 1,
+  "batch_id": "SIMULATED-116ce7763d1f44fbb0a5b5e9303c0a1b",
+  "created_at_utc": "2026-11-23T09:28:21.236027+00:00",
+  "firmware": {
+    "mode": "isolated",
+    "projects": {
+      "initiator": {
+        "project": "bt_cs_ncp",
+        "physical_antenna": 1,
+        "available_antennas": 1,
+        "aox_control_pins": 0,
+        "offset_config_type": "wireless",
+        "wireless_offsets_cm": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wired_offsets_cm": [
+          25,
+          25,
+          0,
+          0
+        ]
+      },
+      "reflector": {
+        "project": "bt_cs_soc_reflector_studio",
+        "physical_antenna": 1,
+        "available_antennas": 1,
+        "aox_control_pins": 0,
+        "offset_config_type": "wireless",
+        "wireless_offsets_cm": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "wired_offsets_cm": [
+          25,
+          25,
+          0,
+          0
+        ]
+      }
+    },
+    "fingerprint": "SIMULATED-7cebaf80035073dbab3e89041667d57de6980eca31737c2e40589ff6e87eb5d8"
+  },
+  "rotated_board": "reflector",
+  "fixed_yaw_deg": 0,
+  "setup": {
+    "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards."
+  },
+  "board_pair": [
+    "SIMULATED-initiator",
+    "SIMULATED-reflector"
+  ],
+  "attempts": [
+    {
+      "attempt_id": "d83b6e956cc44eac9d0cd96fe0279cd1",
+      "started_at_utc": "2026-11-23T09:28:21.248775+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 0
+      },
+      "condition": "1m_0deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref0",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "7d9b363980d444378b418f2fb7909155",
+      "started_at_utc": "2026-11-23T09:28:22.120046+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 45
+      },
+      "condition": "1m_45deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref45",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "9c362c1d1f384d5bb7570f167301c5b3",
+      "started_at_utc": "2026-11-23T09:28:23.032523+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 90
+      },
+      "condition": "1m_90deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref90",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "e7ec30b2df3b4038a3537f1daa10ae9e",
+      "started_at_utc": "2026-11-23T09:28:23.915664+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 135
+      },
+      "condition": "1m_135deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref135",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "47523adf960d4f2b8f656d61c0d24f9c",
+      "started_at_utc": "2026-11-23T09:28:24.761911+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 180
+      },
+      "condition": "1m_180deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref180",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "03d5601f6985472aa989074108498561",
+      "started_at_utc": "2026-11-23T09:28:25.655797+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 225
+      },
+      "condition": "1m_225deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref225",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "ef1d0b3a02844e4482a35e5c31dc6e57",
+      "started_at_utc": "2026-11-23T09:28:26.594821+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 270
+      },
+      "condition": "1m_270deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref270",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "8f36ac4372b34f90a9d450d6cc3f13cd",
+      "started_at_utc": "2026-11-23T09:28:27.385934+00:00",
+      "actual_distance_m": 1,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 315
+      },
+      "condition": "1m_315deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/1m_Ini0_Ref315",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "6af0c09c82ff4b74a33838af06e594ca",
+      "started_at_utc": "2026-11-23T09:28:28.333474+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 0
+      },
+      "condition": "2m_0deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref0",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "b89491e4f28f46d3bf599e15a76156c9",
+      "started_at_utc": "2026-11-23T09:28:29.146734+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 45
+      },
+      "condition": "2m_45deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref45",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "50ea866d141b4c54baad1dd0c29caee7",
+      "started_at_utc": "2026-11-23T09:28:30.020998+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 90
+      },
+      "condition": "2m_90deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref90",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "2fa4f090ff4340e1acfacb6a321d8281",
+      "started_at_utc": "2026-11-23T09:28:30.854029+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 135
+      },
+      "condition": "2m_135deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref135",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "c6557f29162d49318200fbb9423b9e84",
+      "started_at_utc": "2026-11-23T09:28:31.753197+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 180
+      },
+      "condition": "2m_180deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref180",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "5432d86da5d94828a26c884062804d05",
+      "started_at_utc": "2026-11-23T09:28:32.623067+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 225
+      },
+      "condition": "2m_225deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref225",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "706e0a7551b24dd5820695f57eca3b64",
+      "started_at_utc": "2026-11-23T09:28:33.456808+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 270
+      },
+      "condition": "2m_270deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref270",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "1d7251b13eaa466483eec91f9025cfbf",
+      "started_at_utc": "2026-11-23T09:28:34.369034+00:00",
+      "actual_distance_m": 2,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 315
+      },
+      "condition": "2m_315deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/2m_Ini0_Ref315",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "68bc8b9e9eb14982a9f94ba5bb60503c",
+      "started_at_utc": "2026-11-23T09:28:35.210406+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 0
+      },
+      "condition": "5m_0deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref0",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "f62c6a2e4ccd4d2697f51d4d39e151f5",
+      "started_at_utc": "2026-11-23T09:28:36.064989+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 45
+      },
+      "condition": "5m_45deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref45",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "618b25922de945a8a9c03660e5675915",
+      "started_at_utc": "2026-11-23T09:28:36.894413+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 90
+      },
+      "condition": "5m_90deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref90",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "f224f09819e346af9a9915ee25f7beeb",
+      "started_at_utc": "2026-11-23T09:28:37.804694+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 135
+      },
+      "condition": "5m_135deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref135",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "460f6ef5ce1440a68997526fd1976976",
+      "started_at_utc": "2026-11-23T09:28:38.650755+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 180
+      },
+      "condition": "5m_180deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref180",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "e97a46077e3d4d00a8c29c5c232798ef",
+      "started_at_utc": "2026-11-23T09:28:39.511327+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 225
+      },
+      "condition": "5m_225deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref225",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "aeeb62c90b26441980ed17aff1794823",
+      "started_at_utc": "2026-11-23T09:28:40.397782+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 270
+      },
+      "condition": "5m_270deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref270",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "b221d13f5ee14fdbb7b9a1f9ef1afa07",
+      "started_at_utc": "2026-11-23T09:28:41.220848+00:00",
+      "actual_distance_m": 5,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 315
+      },
+      "condition": "5m_315deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/5m_Ini0_Ref315",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "9cab92407ab54c2698c2087f2b3cd934",
+      "started_at_utc": "2026-11-23T09:28:42.079822+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 0
+      },
+      "condition": "10m_0deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref0",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "a572b86d2dac4578a40cf4b888873c82",
+      "started_at_utc": "2026-11-23T09:28:42.984947+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 45
+      },
+      "condition": "10m_45deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref45",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "9acfc7a8a7e44360a5c775217540b1b7",
+      "started_at_utc": "2026-11-23T09:28:43.835160+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 90
+      },
+      "condition": "10m_90deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref90",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "c3635c8047fd42b59ee8afc31887895d",
+      "started_at_utc": "2026-11-23T09:28:44.678946+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 135
+      },
+      "condition": "10m_135deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref135",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "afc731e71f53441892614be73ff2b873",
+      "started_at_utc": "2026-11-23T09:28:45.540061+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 180
+      },
+      "condition": "10m_180deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref180",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "1afe7232d3ef47ccad461ab8f8cb217d",
+      "started_at_utc": "2026-11-23T09:28:46.447708+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 225
+      },
+      "condition": "10m_225deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref225",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "992410f803b54d6f8b7d032d248f6444",
+      "started_at_utc": "2026-11-23T09:28:47.382608+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 270
+      },
+      "condition": "10m_270deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref270",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "a575c13f90334ef5ac64003afc03ada4",
+      "started_at_utc": "2026-11-23T09:28:48.256988+00:00",
+      "actual_distance_m": 10,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 315
+      },
+      "condition": "10m_315deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/10m_Ini0_Ref315",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "cfc4fd0595b24f20b014649e9b5c3f29",
+      "started_at_utc": "2026-11-23T09:28:49.121043+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 0
+      },
+      "condition": "20m_0deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref0",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "11b75282807340cb8a341e673bef2539",
+      "started_at_utc": "2026-11-23T09:28:50.033925+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 45
+      },
+      "condition": "20m_45deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref45",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "eb4df0f6c80e47dd8301bbdc2eb5d9f7",
+      "started_at_utc": "2026-11-23T09:28:50.852135+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 90
+      },
+      "condition": "20m_90deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref90",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "d5054c4f2165471f872b28cadff0c79f",
+      "started_at_utc": "2026-11-23T09:28:51.764860+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 135
+      },
+      "condition": "20m_135deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref135",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "1f398c1ecd7140568888a98c2e24391f",
+      "started_at_utc": "2026-11-23T09:28:52.626720+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 180
+      },
+      "condition": "20m_180deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref180",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "891ccb3d27384f6198a2481926ddbbdd",
+      "started_at_utc": "2026-11-23T09:28:53.488497+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 225
+      },
+      "condition": "20m_225deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref225",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "ca8e4b05a0484c2496ff5a094728ba32",
+      "started_at_utc": "2026-11-23T09:28:54.407581+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 270
+      },
+      "condition": "20m_270deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref270",
+      "user_stopped": false
+    },
+    {
+      "attempt_id": "4636ac5b0ad143f98e40b0ec26e79fa7",
+      "started_at_utc": "2026-11-23T09:28:55.264837+00:00",
+      "actual_distance_m": 20,
+      "conditions": {
+        "setup_notes": "SIMULATED software demo; no physical boards were measured. Expected fit: measured = actual + 0.40 m. ANT1 baseline: 0 cm on both boards.",
+        "initiator_yaw_deg": 0,
+        "reflector_yaw_deg": 315
+      },
+      "condition": "20m_315deg",
+      "status": "complete",
+      "finite_filtered_estimate_count": 100,
+      "detail": "100 filtered estimates and reports saved.",
+      "live_folder": "guided/Batch2_ANT1-ANT1_SIMULATED_0cm/20m_Ini0_Ref315",
+      "user_stopped": false
+    }
+  ],
+  "completed_conditions": [
+    "10m_0deg",
+    "10m_135deg",
+    "10m_180deg",
+    "10m_225deg",
+    "10m_270deg",
+    "10m_315deg",
+    "10m_45deg",
+    "10m_90deg",
+    "1m_0deg",
+    "1m_135deg",
+    "1m_180deg",
+    "1m_225deg",
+    "1m_270deg",
+    "1m_315deg",
+    "1m_45deg",
+    "1m_90deg",
+    "20m_0deg",
+    "20m_135deg",
+    "20m_180deg",
+    "20m_225deg",
+    "20m_270deg",
+    "20m_315deg",
+    "20m_45deg",
+    "20m_90deg",
+    "2m_0deg",
+    "2m_135deg",
+    "2m_180deg",
+    "2m_225deg",
+    "2m_270deg",
+    "2m_315deg",
+    "2m_45deg",
+    "2m_90deg",
+    "5m_0deg",
+    "5m_135deg",
+    "5m_180deg",
+    "5m_225deg",
+    "5m_270deg",
+    "5m_315deg",
+    "5m_45deg",
+    "5m_90deg"
+  ],
+  "simulated": true,
+  "batch_name": "Batch2_ANT1-ANT1_SIMULATED_0cm"
+}
