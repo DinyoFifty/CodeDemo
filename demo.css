@@ -6,11 +6,11 @@
 #demo-window[data-layout=terminal] { width: min(850px, calc(100vw - 40px)); }
 .demo-window-header { display: flex; align-items: center; gap: 13px; height: 42px; background: #303030; border-bottom: 1px solid #444; }
 .demo-window-header h2 { flex: 1; border: 0; background: none; margin: 0; padding: 10px 15px; font: 14px "Segoe UI", sans-serif; }
-.simulation-badge { font-size: 12px; color: #d9c292; border: 1px solid #6a5b3d; padding: 2px 7px; white-space: nowrap; }
+.simulation-badge { font-size: 12px; color: #999; padding: 2px 5px; white-space: nowrap; }
 .demo-close { color: #ccc; background: none; font-size: 24px; border: 0; padding: 3px 14px; height: 100%; }
 .demo-close:hover { background: #ad3333; color: #fff; }
 .demo-body { min-height: 100px; max-height: calc(100dvh - 110px); overflow: auto; }
-.demo-terminal { height: 310px; background: #181818; padding: 19px 22px; font: 14px/1.75 "Cascadia Code", Consolas, monospace; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.demo-terminal { height: 245px; background: #181818; padding: 19px 22px; font: 14px/1.75 "Cascadia Code", Consolas, monospace; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
 .demo-terminal div { min-height: 24px; }
 .terminal-command { color: #ddd; }
 .terminal-muted { color: #999; }
@@ -28,8 +28,8 @@
 .mock-analyzer { display: grid; grid-template-columns: 205px minmax(0,1fr); min-height: 485px; }
 .analyzer-sidebar { border-right: 1px solid #383838; padding: 22px 18px; font-size: 14px; background: #252526; }
 .analyzer-device { margin: 4px 0 6px; color: #ddd; font-weight: 600; }
+.analyzer-device.device-secondary { margin-top: 26px; }
 .analyzer-sidebar h3 { margin: 28px 0 10px; font-size: 13px; font-weight: 400; color: #929292; }
-.analyzer-replay { font-size: 12px; line-height: 1.6; color: #999; margin-top: 30px; }
 .analyzer-content { min-width: 0; padding: 20px 18px 18px; }
 .analyzer-metrics { display: flex; align-items: baseline; gap: 12px; padding: 2px 22px 15px 45px; font-size: 13px; color: #999; }
 .analyzer-metrics strong { font-size: 23px; font-weight: 400; color: #ddd; }
@@ -71,6 +71,13 @@
 .fit-points { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 15px; font-variant-numeric: tabular-nums; }
 .fit-points th, .fit-points td { padding: 6px 5px; text-align: right; border-bottom: 1px solid #393939; font-weight: 400; }
 .fit-points th { color: #999; }
+.offset-table { width: 100%; border-collapse: collapse; margin: 8px 0 22px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.offset-table th, .offset-table td { padding: 8px 3px; text-align: right; font-weight: 400; border-bottom: 1px solid #363636; }
+.offset-table th { color: #999; }
+.offset-table th:first-child, .offset-table td:first-child { text-align: left; }
+.regression-details { margin-top: 22px; font-size: 13px; }
+.regression-details summary { color: #999; cursor: pointer; width: max-content; }
+.regression-details[open] summary { margin-bottom: 14px; }
 @media(max-width:700px) {
   #demo-window, #demo-window[data-layout=terminal] { width: calc(100vw - 16px); max-height: calc(100dvh - 16px); }
   .demo-body { max-height: calc(100dvh - 65px); }

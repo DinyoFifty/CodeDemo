@@ -70,7 +70,6 @@
       log.scrollTop = log.scrollHeight;
     };
     write(`PS GenieFiles> python ${script}`, "terminal-command");
-    write("Browser simulation · local files are unchanged.", "terminal-muted");
     write("");
     return write;
   }
@@ -78,18 +77,15 @@
     const script = calibration ? "calibration.py" : "normal.py";
     const {run, body} = open(script);
     const write = terminal(body, script);
-    if (calibration) write(`Calibration antenna [1 = ANT1, 2 = ANT2, Enter = ANT1]? ${antenna}`);
     if (!await pause(run, 300)) return;
-    write("Configuring bt_cs_ncp…");
+    write("Configuring initiator…");
     if (!await pause(run, 350)) return;
-    write("Configuring bt_cs_soc_reflector_studio…");
+    write("Configuring reflector…");
     if (!await pause(run, 350)) return;
     mode.name = calibration ? "calibration" : "normal";
     mode.antenna = antenna;
     write("");
-    write(calibration ? `Calibration mode · ANT${antenna} · 1 available antenna · 0 AoX control pins` : "Normal mode · ANT1 + ANT2 · 2 available antennas · 1 AoX control pin", "terminal-success");
-    write("Both firmware project settings simulated. Next: flash.py.");
-    write("Process exited (0).", "terminal-muted");
+    write(calibration ? `Calibration mode · ANT${antenna}` : "Normal mode · ANT1 + ANT2", "terminal-success");
     const actions = element("div", "demo-actions");
     if (calibration) {
       actions.append(button("Use ANT1", () => configure(true, 1)), button("Use ANT2", () => configure(true, 2)));
@@ -101,16 +97,13 @@
   async function flash() {
     const {run, body} = open("flash.py");
     const write = terminal(body, "flash.py");
-    write(`Settings: ${modeLabel()}`);
-    write("Detecting debug probes…");
+    write(modeLabel());
+    write("Scanning…");
     if (!await pause(run, 650)) return;
-    write("Found: DEMO-REFLECTOR (simulated USB probe)", "terminal-success");
-    write("Board role: reflector");
-    write("Firmware project: bt_cs_soc_reflector_studio");
+    write("Found: DEMO-REFLECTOR", "terminal-success");
     if (!await pause(run, 350)) return;
-    write("Building firmware…");
+    write("Building bt_cs_soc_reflector_studio…");
     if (!await pause(run, 550)) return;
-    write("Build complete.");
     write("Programming reflector…");
     const progress = element("progress", "flash-progress");
     progress.max = 100;
@@ -121,9 +114,7 @@
       if (!await pause(run, 90)) return;
       progress.value = count;
     }
-    write("Verify: OK · Reset: OK", "terminal-success");
-    write("Reflector flash simulation complete.", "terminal-success");
-    write("Process exited (0).", "terminal-muted");
+    write("Flash complete · verified", "terminal-success");
     body.append(button("Close", close, "demo-button terminal-close"));
     complete(run);
   }
@@ -182,7 +173,7 @@
   }
   async function analyzer() {
     const {run, body} = open("Channel Sounding Analyzer", "analyzer");
-    body.append(element("p", "demo-loading", "Opening simulated recording…"));
+    body.append(element("p", "demo-loading", "Loading…"));
     const trials = await loadTrials();
     if (!valid(run)) return;
     const sample = trials.find((trial) => trial.actual === 1 && trial.yaw === 0);
@@ -190,11 +181,10 @@
     if (values.length !== 100) throw new Error("The demonstration needs 100 saved readings.");
     const shell = element("div", "mock-analyzer");
     const side = element("aside", "analyzer-sidebar");
-    side.append(element("div", "analyzer-device", "Demo initiator"), element("div", "terminal-success", "Connected"),
-      element("h3", "", "Reflector"), element("div", "analyzer-device", "Demo reflector"),
+    side.append(element("div", "analyzer-device", "Initiator"), element("div", "terminal-success", "Connected"),
+      element("div", "analyzer-device device-secondary", "Reflector"),
       element("div", "terminal-success", "Connected"), element("h3", "", "Mode"), element("div", "", modeLabel()),
-      element("h3", "", "Reference distance"), element("div", "", "1 m"),
-      element("p", "analyzer-replay", "Saved simulated data · ANT1 · 0 cm capture offsets"));
+      element("h3", "", "Reference distance"), element("div", "", "1 m"));
     const content = element("div", "analyzer-content");
     const metrics = element("div", "analyzer-metrics");
     const count = element("strong", "", "0 / 100");
@@ -214,7 +204,11 @@
     status.id = "demo-analyzer-status";
     content.append(metrics, frame.svg, progress, status);
     shell.append(side, content);
-    body.replaceChildren(shell);
+    const actions = element("div", "demo-actions");
+    const dismiss = button("Close", close);
+    dismiss.id = "demo-analyzer-close";
+    actions.append(dismiss);
+    body.replaceChildren(shell, actions);
     const points = [];
     for (let i = 0; i < 100; i++) {
       if (!await pause(run, 65)) return;
@@ -224,12 +218,10 @@
       reading.textContent = `${values[i].toFixed(3)} m`;
       progress.value = i + 1;
     }
-    status.textContent = `100 readings complete · median ${median(values).toFixed(3)} m · disconnecting`;
+    status.textContent = `Complete · median ${median(values).toFixed(3)} m`;
     status.classList.add("terminal-success");
     complete(run);
-    if (!await pause(run, 1200)) return;
-    $("status").textContent = "Analyzer demo complete · 100 readings · disconnected";
-    close();
+    $("status").textContent = `100 readings · median ${median(values).toFixed(3)} m`;
   }
   function fitTrials(trials) {
     if (!trials.length) throw new Error("Select at least one recording.");
@@ -258,45 +250,57 @@
     const chosen = trials.filter((trial) => selected.has(trial.id));
     let fit;
     try { fit = fitTrials(chosen); } catch (error) { const alert = body.querySelector(".demo-selection-error"); alert.textContent = error.message; return; }
-    $("demo-title").textContent = "linearreg.py — Distance regression";
+    $("demo-title").textContent = "linearreg.py";
     const layout = element("div", "regression-chart-layout");
     const figure = element("div", "regression-figure");
     const max = Math.ceil(Math.max(...fit.points.map((p) => Math.max(p.actual,p.measured))) * 1.05 / 5) * 5;
-    const frame = chartFrame("Regression of saved simulated recordings", {x0:0,x1:max,y0:0,y1:max}, "Actual distance (m)", "Median measured distance (m)");
+    const frame = chartFrame("Regression of saved simulated recordings", {x0:0,x1:max,y0:0,y1:max}, "Actual distance (m)", "Median distance (m)");
     frame.svg.append(svgNode("line", {x1:frame.x(0),y1:frame.y(0),x2:frame.x(max),y2:frame.y(max),class:"chart-reference"}));
     for (const trial of chosen) frame.svg.append(svgNode("circle", {cx:frame.x(trial.actual),cy:frame.y(trial.median),r:3,class:"chart-trial"}));
     if (!fit.same) frame.svg.append(svgNode("line", {x1:frame.x(0),y1:frame.y(fit.intercept),x2:frame.x(max),y2:frame.y(fit.slope*max+fit.intercept),class:"chart-fit"}));
     else frame.svg.append(svgNode("line", {x1:frame.x(0),y1:frame.y(fit.points[0].measured),x2:frame.x(max),y2:frame.y(fit.points[0].measured),class:"chart-fit"}));
     for (const point of fit.points) frame.svg.append(svgNode("circle", {cx:frame.x(point.actual),cy:frame.y(point.measured),r:6,class:"chart-point"}));
     const legend = element("div", "chart-legend");
-    legend.append(element("span", "legend-reference", "Ideal"), element("span", "legend-point", "Median of orientation medians"), element("span", "legend-fit", fit.same ? "Median bias" : "Best fit"));
+    const medians = element("span", "legend-point", "Median");
+    medians.title = "Median of the orientation medians at each actual distance.";
+    legend.append(element("span", "legend-reference", "Ideal"), medians, element("span", "legend-fit", fit.same ? "Bias" : "Fit"));
     figure.append(frame.svg, legend);
     const stats = element("aside", "regression-stats");
-    stats.append(element("h3", "", "ANT1 ↔ ANT1"), element("p", "", `${chosen.length} recordings · ${fit.points.length} ${fit.points.length===1?"distance":"distances"}`));
+    stats.append(element("h3", "", "ANT1 ↔ ANT1"));
     const equation = element("p", "fit-equation", fit.same ? `Median bias: ${fit.intercept.toFixed(3)} m` : `y = ${fit.slope.toFixed(4)}x ${fit.intercept<0?"−":"+"} ${Math.abs(fit.intercept).toFixed(3)} m`);
     equation.id = "demo-fit-equation";
     stats.append(equation);
-    if (fit.r2 !== null) stats.append(element("p", "", `R² = ${fit.r2.toFixed(4)}`));
-    if (fit.same) stats.append(element("p", "terminal-muted", "One distance: bias estimate only; slope is not measured."));
-    stats.append(element("h3", "", "Captured offsets"), element("p", "", `Initiator ${fit.old[0]} cm · Reflector ${fit.old[1]} cm`), element("h3", "", "Illustrative ANT1 offsets"));
-    const rec = element("p", "terminal-success", `Initiator ${fit.recommended[0]} cm · Reflector ${fit.recommended[1]} cm`);
+    if (fit.same) stats.append(element("p", "terminal-muted", "Single distance · bias only"));
+    stats.append(element("h3", "", "Offset (cm)"));
+    const offsets = element("table", "offset-table");
+    const offsetHeader = element("tr");
+    offsetHeader.append(element("th", "", ""), element("th", "", "Initiator"), element("th", "", "Reflector"));
+    const captured = element("tr");
+    captured.append(element("td", "", "Captured"), ...fit.old.map((value) => element("td", "", String(value))));
+    const rec = element("tr", "terminal-success");
     rec.id = "demo-recommendation";
-    stats.append(rec, element("p", "terminal-muted", "Simulated data only. No offset files are changed."));
+    rec.append(element("td", "", "Suggested"), ...fit.recommended.map((value) => element("td", "", String(value))));
+    offsets.append(offsetHeader, captured, rec);
+    stats.append(offsets);
+    const details = element("details", "regression-details");
+    details.append(element("summary", "", "Details"), element("p", "terminal-muted", `${chosen.length} recordings · ${fit.points.length} ${fit.points.length===1?"distance":"distances"}`));
+    if (fit.r2 !== null) details.append(element("p", "", `R² = ${fit.r2.toFixed(4)}`));
     const table = element("table", "fit-points");
     const head = element("tr"); head.append(element("th", "", "Actual (m)"), element("th", "", "Median (m)")); table.append(head);
     for (const point of fit.points) { const row = element("tr"); row.append(element("td", "", String(point.actual)), element("td", "", point.measured.toFixed(3))); table.append(row); }
-    stats.append(table);
+    details.append(table);
+    stats.append(details);
     layout.append(figure, stats);
     const actions = element("div", "demo-actions");
-    actions.append(button("Back to recordings", () => regressionPicker(run, body, trials, selected)), button("Close", close));
+    actions.append(button("Back", () => regressionPicker(run, body, trials, selected)), button("Close", close));
     body.replaceChildren(layout, actions);
     complete(run);
   }
   function regressionPicker(run, body, trials, selected = new Set(trials.map((t) => t.id))) {
     if (!valid(run)) return;
-    $("demo-title").textContent = "linearreg.py — Select recordings";
+    $("demo-title").textContent = "linearreg.py";
     const top = element("div", "regression-picker-tools");
-    const summary = element("span", "", "Saved simulated batch · ANT1");
+    const summary = element("span", "", "ANT1 recordings");
     const count = element("span", "selection-count");
     count.id = "demo-selection-count";
     top.append(summary, button("Select all", () => { trials.forEach((t) => selected.add(t.id)); render(); }), button("Clear", () => { selected.clear(); render(); }), count);
@@ -334,7 +338,7 @@
   }
   async function regression() {
     const {run, body} = open("linearreg.py — Select recordings", "regression");
-    body.append(element("p", "demo-loading", "Loading saved simulated recordings…"));
+    body.append(element("p", "demo-loading", "Loading…"));
     const trials = await loadTrials();
     if (!valid(run)) return;
     regressionPicker(run, body, trials);
